@@ -1,0 +1,24 @@
+/* ==========================================================================
+   CSS Reset & Base Styles
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: 'Cairo', 'Outfit', system-ui, -apple-system, sans-serif;
+    background: var(--bg-body);
+    color: var(--text-main);
+    display: flex;
+    min-height: 100vh;
+    overflow-x: hidden;
+    direction: rtl;
+    unicode-bidi: embed;
+    font-size: var(--font-size-base);
+    line-height: 1.6;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}

@@ -1,0 +1,40 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg_grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4361ee" />
+      <stop offset="100%" stop-color="#4cc9f0" />
+    </linearGradient>
+    <linearGradient id="face_grad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#f0f2f5" stop-opacity="0.8" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" />
+      <feOffset dx="0" dy="4" result="offsetblur" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="100" fill="url(#bg_grad)" />
+  
+  <!-- Silhouette Inner Shadow Effect -->
+  <path d="M100 45C75.1472 45 55 65.1472 55 90C55 106.335 63.705 120.627 76.7369 128.487C53.3855 137.94 37 160.554 37 187C37 189.209 38.7909 191 41 191H159C161.209 191 163 189.209 163 187C163 160.554 146.615 137.94 123.263 128.487C136.295 120.627 145 106.335 145 90C145 65.1472 124.853 45 100 45Z" fill="white" fill-opacity="0.15" />
+  
+  <!-- Main Character Shape -->
+  <g filter="url(#shadow)">
+    <!-- Head -->
+    <circle cx="100" cy="90" r="40" fill="url(#face_grad)" />
+    <!-- Body -->
+    <path d="M45 190C45 162.386 67.3858 140 95 140H105C132.614 140 155 162.386 155 190V191H45V190Z" fill="url(#face_grad)" />
+  </g>
+  
+  <!-- Subtle Details -->
+  <circle cx="100" cy="30" r="4" fill="white" fill-opacity="0.4" />
+</svg>

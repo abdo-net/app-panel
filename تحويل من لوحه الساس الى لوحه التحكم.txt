@@ -1,0 +1,57 @@
+
+sudo nano /etc/apache2/sites-available/sas4.conf
+
+<VirtualHost *:80>
+    ProxyPass /userlivetraffic "http://localhost:5002"
+    ProxyPassReverse /userlivetraffic "http://localhost:5002"
+
+    ProxyPass /radiuslog "http://localhost:5001"
+    ProxyPassReverse /radiuslog "http://localhost:5001"
+
+    ProxyRequests off
+
+
+    # ===== USER BACKEND (API) =====
+    Alias /user/api /opt/sas4/site/user/backend/public/
+    <Directory /opt/sas4/site/user/backend/public/>
+        AllowOverride All
+        Require all granted
+    </Directory>
+
+
+    # ===== USER FRONTEND =====
+    Alias /user /opt/sas4/site/user/frontend/
+    <Directory /opt/sas4/site/user/frontend/>
+        AllowOverride All
+        Require all granted
+    </Directory>
+
+
+    # ===== NEW USE FOLDER =====
+    Alias /app /var/www/html/app
+    <Directory /var/www/html/app>
+        AllowOverride All
+        Require all granted
+    </Directory>
+
+
+
+    # ===== ADMIN BACKEND (API) =====
+    Alias /admin/api /opt/sas4/site/admin/backend/public/
+    <Directory /opt/sas4/site/admin/backend/public/>
+        AllowOverride All
+        Require all granted
+    </Directory>
+
+
+    # ===== ADMIN FRONTEND (ROOT) =====
+    Alias / /opt/sas4/site/admin/frontend/
+    <Directory /opt/sas4/site/admin/frontend/>
+        AllowOverride All
+        Require all granted
+    </Directory>
+</VirtualHost>
+---------------------------------------------
+
+sudo a2ensite sas4.conf
+sudo systemctl reload apache2

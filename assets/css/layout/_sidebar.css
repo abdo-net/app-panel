@@ -1,0 +1,95 @@
+/* ==========================================================================
+   Sidebar Navigation
+   ========================================================================== */
+
+.sidebar {
+    width: 280px;
+    background: var(--sidebar-bg);
+    height: 100vh;
+    position: fixed;
+    right: 0;
+    top: 0;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+    padding: 30px 20px;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+[dir="ltr"] .sidebar {
+    right: auto;
+    left: 0;
+    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.03);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 50px;
+    padding: 0 10px;
+}
+
+.logo-area h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    list-style: none;
+    flex-grow: 1;
+}
+
+.nav-item {
+    margin-bottom: 8px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 20px;
+    text-decoration: none;
+    color: var(--text-main);
+    border-radius: 16px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    background: transparent;
+    border: 2px solid transparent;
+}
+
+.nav-link:hover {
+    background: linear-gradient(135deg, rgba(67, 97, 238, 0.08) 0%, rgba(76, 201, 240, 0.05) 100%);
+    color: var(--primary);
+    transform: translateX(-5px);
+    border-color: rgba(67, 97, 238, 0.15);
+}
+
+.nav-link.active {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    color: white;
+    box-shadow: 0 8px 25px rgba(67, 97, 238, 0.35);
+    transform: translateX(-5px);
+}
+
+.nav-link img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover img {
+    transform: scale(1.15) rotate(-5deg);
+    filter: drop-shadow(0 8px 15px rgba(67, 97, 238, 0.25));
+}
+
+.nav-link.active img {
+    filter: drop-shadow(0 4px 12px rgba(255, 255, 255, 0.5));
+    transform: scale(1.1);
+}

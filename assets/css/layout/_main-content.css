@@ -1,0 +1,33 @@
+/* ==========================================================================
+   Main Content Layout
+   ========================================================================== */
+
+.main-content {
+    flex: 1;
+    margin-right: 280px;
+    /* Match sidebar width */
+    padding: 40px;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-body);
+    /* Removed width: 0 and min-width: 0 as they can cause issues on some browsers */
+}
+
+/* RTL Specific Adjustments */
+[dir="rtl"] .main-content {
+    margin-right: 280px;
+    margin-left: 0;
+}
+
+[dir="ltr"] .main-content {
+    margin-left: 280px;
+    margin-right: 0;
+}
+
+.container-fluid {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
