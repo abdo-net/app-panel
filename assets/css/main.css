@@ -1,0 +1,31 @@
+/* ==========================================================================
+   SAS UCP - Main CSS Entry Point
+   ========================================================================== 
+   
+   This file imports all modular CSS files in the correct order.
+   Load order matters! Variables must come first, responsive last.
+   
+   ========================================================================== */
+
+/* Base Styles */
+@import 'base/_variables.css';
+@import 'base/_reset.css';
+
+/* Layout */
+@import 'layout/_sidebar.css';
+@import 'layout/_topbar.css';
+@import 'layout/_main-content.css';
+@import 'layout/_mobile-nav.css';
+
+/* Components */
+@import 'components/_buttons.css';
+@import 'components/_cards.css';
+@import 'components/_forms.css';
+@import 'components/_tables.css';
+@import 'components/_modals.css';
+@import 'components/_dropdown.css';
+@import 'components/_badges.css';
+@import 'components/_settings.css';
+
+/* Responsive (MUST be last to override properly) */
+@import 'responsive/_mobile.css';

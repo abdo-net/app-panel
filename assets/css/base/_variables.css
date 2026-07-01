@@ -1,0 +1,45 @@
+/* ==========================================================================
+   Variables & Theme Configuration
+   ========================================================================== */
+
+:root {
+    /* Core palette */
+    --primary: #4361ee;
+    --primary-light: #4895ef;
+    --secondary: #3f37c9;
+    --success: #4cc9f0;
+    --danger: #f72585;
+
+    /* Light Mode (Default) */
+    --bg-body: #f8f9fc;
+    --sidebar-bg: #ffffff;
+    --card-bg: rgba(255, 255, 255, 0.8);
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.4);
+    --shadow-sm: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    --shadow-md: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+
+    /* Fluid Typography Foundation */
+    --font-size-base: clamp(0.9rem, 0.2vw + 0.8rem, 1rem);
+    --font-size-lg: clamp(1.1rem, 0.5vw + 1rem, 1.3rem);
+    --font-size-xl: clamp(1.5rem, 1vw + 1.2rem, 2rem);
+    --font-size-sm: clamp(0.75rem, 0.1vw + 0.7rem, 0.85rem);
+}
+
+/* Dark Mode Theme */
+:root.dark-mode,
+html.dark-mode {
+    --bg-body: #0f172a;
+    --sidebar-bg: #1e293b;
+    --card-bg: rgba(30, 41, 59, 0.7);
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    --glass-bg: rgba(30, 41, 59, 0.6);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --shadow-sm: 0 4px 6px -1px rgb(0 0 0 / 0.3);
+    --shadow-md: 0 10px 15px -3px rgb(0 0 0 / 0.4);
+    --shadow-lg: 0 20px 25px -5px rgb(0 0 0 / 0.5);
+}

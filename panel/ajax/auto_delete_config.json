@@ -1,0 +1,10 @@
+{
+    "hour": 0,
+    "minute": 0,
+    "enabled": true,
+    "interval_mode": true,
+    "interval_minutes": 60,
+    "expiration_delete_enabled": true,
+    "grace_period_days": 3,
+    "protection_date": ""
+}

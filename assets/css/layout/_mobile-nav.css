@@ -1,0 +1,59 @@
+/* ==========================================================================
+   Mobile Navigation (Floating Island)
+   ========================================================================== */
+
+.mobile-nav {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 10px 15px;
+    z-index: 1001;
+    box-shadow: var(--shadow-lg);
+    justify-content: space-around;
+    align-items: center;
+    transition: transform 0.3s ease, background-color 0.4s ease;
+}
+
+.mobile-nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 8px;
+    border-radius: 18px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    flex: 1;
+}
+
+.mobile-nav-item img {
+    width: 28px !important;
+    height: 28px !important;
+    max-width: 28px !important;
+    object-fit: contain;
+    transition: inherit;
+    /* Removed drop-shadow filter to prevent black blob issues on some mobile browsers */
+    filter: none !important;
+}
+
+.mobile-nav-item.active {
+    color: var(--primary);
+    background: rgba(67, 97, 238, 0.08);
+}
+
+.mobile-nav-item.active img {
+    transform: translateY(-5px) scale(1.15);
+    /* Subtle shadow for active state only */
+    filter: drop-shadow(0 4px 8px rgba(67, 97, 238, 0.2)) !important;
+}

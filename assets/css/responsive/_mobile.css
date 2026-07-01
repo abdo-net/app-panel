@@ -1,0 +1,184 @@
+/* ==========================================================================
+   Mobile Responsive Styles - ULTRA AGGRESSIVE RESET
+   ========================================================================== */
+
+@media (max-width: 992px) {
+
+    /* Force Body to be a simple block container */
+    html,
+    body {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: hidden !important;
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        min-height: 100vh !important;
+    }
+
+    /* Completely eliminate Sidebar */
+    .sidebar,
+    aside.sidebar,
+    [dir="rtl"] .sidebar,
+    [dir="ltr"] .sidebar {
+        display: none !important;
+        width: 0 !important;
+        height: 0 !important;
+        position: absolute !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+    }
+
+    /* Force Main Content to fill screen */
+    .main-content,
+    main.main-content,
+    [dir="rtl"] .main-content,
+    [dir="ltr"] .main-content,
+    html[dir="rtl"] .main-content,
+    html[dir="ltr"] .main-content {
+        margin: 0 !important;
+        padding: 15px !important;
+        padding-bottom: 100px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 100% !important;
+        display: block !important;
+        flex: none !important;
+        position: relative !important;
+        right: auto !important;
+        left: auto !important;
+    }
+
+    /* Mobile Nav Visibility */
+    .mobile-nav {
+        display: flex !important;
+    }
+
+    /* Top Bar - Keep it simple */
+    .top-bar {
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        margin-bottom: 20px !important;
+        width: 100% !important;
+        gap: 10px !important;
+    }
+
+    .top-bar h1 {
+        font-size: 0.9rem !important;
+        display: block !important;
+        margin: 0 !important;
+        white-space: nowrap !important;
+    }
+
+    .user-pill {
+        padding: 0 !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        border-radius: 50% !important;
+        width: 40px !important;
+        height: 40px !important;
+        justify-content: center !important;
+    }
+
+    /* Hide the text info container (Name + Status Dot) */
+    .user-pill>div:first-child {
+        display: none !important;
+    }
+
+    .user-pill .avatar {
+        width: 38px !important;
+        height: 38px !important;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1) !important;
+    }
+
+    /* Grid Resets */
+    .adaptive-dashboard-row,
+    .stats-grid-top {
+        display: block !important;
+        width: 100% !important;
+    }
+
+    .adaptive-item,
+    .stat-card {
+        width: 100% !important;
+        margin-bottom: 15px !important;
+        display: flex !important;
+    }
+
+    /* Stat Cards internal layout */
+    .stat-card {
+        padding: 15px !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+    }
+
+    .stat-info h3 {
+        font-size: 0.65rem !important;
+    }
+
+    .stat-info p {
+        font-size: 0.9rem !important;
+    }
+
+    .stat-icon-3d {
+        width: 35px !important;
+        height: 35px !important;
+    }
+
+    /* Chart */
+    .chart-container {
+        height: 200px !important;
+        width: 100% !important;
+    }
+
+    /* Glass Panels */
+    .glass-panel {
+        padding: 15px !important;
+        margin-bottom: 15px !important;
+        width: 100% !important;
+    }
+
+    /* Settings Specific Mobile Fixes */
+    .settings-grid {
+        display: block !important;
+    }
+
+    .settings-sidebar {
+        margin-bottom: 20px !important;
+    }
+
+    .form-row {
+        display: block !important;
+    }
+
+    .form-group {
+        margin-bottom: 15px !important;
+    }
+
+    /* Login Page Mobile Fixes */
+    .login-page-container {
+        display: flex !important;
+        position: fixed !important;
+        width: 100% !important;
+        height: 100% !important;
+        z-index: 9999 !important;
+        top: 0 !important;
+        left: 0 !important;
+    }
+
+    .login-card {
+        padding: 25px !important;
+        width: 90% !important;
+        max-width: 400px !important;
+    }
+}
+
+/* Extra Small Screens */
+@media (max-width: 480px) {
+    .top-bar h1 {
+        font-size: 0.8rem !important;
+    }
+}
